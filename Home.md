@@ -8,6 +8,7 @@ The **Seat Reservation System** allows users to select seats and make reservatio
 
 We use **GitHub** for managing the codebase of the Seat Reservation System. GitHub helps us efficiently collaborate, track changes, and ensure that the system's development is organized. 
 
+
 ## Key Features of the Seat Reservation System
 
 - **Book**: Users can select a column and row to reserve it by inputting their name. The seat will turn red once booked.
